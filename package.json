@@ -1,0 +1,14 @@
+{
+  "name": "miningtroll-dashboard",
+  "version": "1.0.0",
+  "private": true,
+  "description": "MiningTroll landing page and protected responsive dashboard with API-backed work data.",
+  "main": "server.js",
+  "engines": {
+    "node": "22.x"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  }
+}
